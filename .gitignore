@@ -1,0 +1,22 @@
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+main.tex
+main.pdf
+
+# Naukri agent secrets
+naukri-agent/.env
+naukri-agent/applied_jobs.json
+
+# System
+.DS_Store
+.playwright-mcp/
+
+# Research/temp
+*.png
+QA_Market_Expectations_2026.md
+src/
